@@ -1,39 +1,43 @@
-# Borrador de política de privacidad de Pretty Pet Launcher
+# Pretty Pet Launcher Privacy Policy
 
-**Antes de publicar**. Sustituye los campos entre corchetes, revisa el contenido con la compilación firmada y retira esta nota de la página pública.
+Lu Developer · ludeveloper97@gmail.com
 
-Responsable de la aplicación **LuDev**
+Last updated December 27, 2026
 
-Contacto de privacidad **ludeveloper97@gmail.com**
+Pretty Pet Launcher organizes your Android home screen. You don't need an account. The launcher processes your home screen data on your device. Lu Developer does not receive that data, sell it or use it for advertising. This version contains no advertising or remote analytics services.
 
-Última actualización **12/26/2026**
+## What the launcher uses and why
 
-## Qué hace la aplicación
+Android lets us see the apps, shortcuts, profiles and widgets available to the launcher. We use their names, identifiers and icons to display the app drawer, launch apps, provide search and organize your home screen. Hiding an app only changes how the launcher displays it.
 
-Pretty Pet Launcher organiza tu pantalla de inicio de Android. Puedes colocar aplicaciones y widgets, elegir un fondo, personalizar gestos y jugar con gatos animados. La aplicación funciona sin crear una cuenta.
+The launcher stores your home screen layout, pages, folders, shortcuts, widgets and their identifiers, hidden apps, gestures, themes and preferences on your device. It also remembers the cats, their positions and activity, toys, the positions of the phone and toolbox in each scene and icons the cats have moved.
 
-## Qué información se usa
+Your miau balance, unlocked toys, cats and scenes, and the daily draw are stored on your device. To prevent a banknote from being collected twice, the launcher keeps the date and outcome of the draw and a record of which notes you collected. Miaus are earned by playing, can only be used in the launcher and cannot be exchanged for cash.
 
-- **Aplicaciones y perfiles visibles**. Consultamos las aplicaciones que Android nos permite mostrar, con sus nombres, identificadores e iconos. Usamos esta información para crear el cajón, abrir aplicaciones, resolver accesos directos, mostrar iconos y organizar tus páginas.
-- **Escritorio y preferencias**. Guardamos en el dispositivo la cuadrícula, las páginas, los accesos, las carpetas, los grupos, las aplicaciones ocultas, los widgets y tus ajustes. También guardamos las opciones de los gatos, su actividad y posición, los juguetes y la ubicación de los iconos que mueven.
-- **Búsqueda**. Si activas el historial, guardamos las búsquedas recientes en el dispositivo. Puedes borrarlas desde los ajustes de búsqueda.
-- **Dibujos y gestos**. Si eliges una imagen para un icono, Android te permite seleccionar el archivo. Usamos una copia local adaptada al icono. Al tocar o arrastrar un elemento en el escritorio, la aplicación utiliza la posición del toque para moverlo o animar una reacción. Los gatos se muestran en este launcher.
-- **Reloj, idioma y batería**. Consultamos la hora y los ajustes del sistema para la iluminación, los textos y los widgets. El indicador de batería utiliza el nivel de carga que comunica Android.
+In Real mode, the launcher saves each cat’s feeding schedule, the time its bowl was emptied, automatic refill settings, ghost status and any permanent protection on your device. It also stores which home screen items are affected by the cat’s powers and your progress in clearing each mark. It uses the device clock to time meals and keep track of days without food. Local backups can include these details.
 
-## Permisos y otras aplicaciones
+If you enable search history, the launcher stores recent searches on your device. You can turn this off and clear your history in search settings. When you select an image for an icon, the launcher saves a resized copy in its private storage.
 
-Puedes usar la aplicación sin convertirla en tu pantalla de inicio predeterminada. Android te pide confirmación para cambiar de launcher, vincular determinados widgets o desinstalar una aplicación. Un gesto opcional de bloqueo de pantalla puede requerir que habilites la administración del dispositivo. Su única función administrativa es bloquear la pantalla cuando activas el gesto. Puedes revocar esa autorización desde los ajustes de seguridad de Android. Algunas reacciones pueden utilizar vibración.
+While you use the launcher, taps and drags help it recognize gestures, move items and animate the cats' reactions. The device clock sets the schedule for banknotes and automatic lighting. Built-in widgets may read the date, time, battery level and charging status. System language and accessibility settings help the app adapt its interface.
 
-Al abrir otra aplicación, usar un widget de terceros o seguir un enlace, interviene la aplicación o el proveedor que elijas. Sus propias políticas se aplican al contenido que gestionan.
+## Optional features and other providers
 
-## Dónde se guarda la información
+If you choose to show your cat on the lock screen, Android asks you to confirm the live wallpaper. To draw it, we store your choice of cat, scene, lighting, motion and quality on your device. The wallpaper checks whether the screen is on, whether the device is locked and whether battery saver is on. It does not receive your touches, shortcuts, notifications or unlock credentials. You can switch back to “Home screen only” to hide the cat and change the wallpaper in Android settings.
 
-Esta versión utiliza almacenamiento local en el dispositivo. Pretty Pet Launcher no envía tu inventario de aplicaciones, tus búsquedas ni la configuración de tu escritorio a servidores del desarrollador. No vende estos datos ni incorpora publicidad o analítica remota.
+You choose whether to set Pretty Pet Launcher as your default home app. Android controls widget binding and asks you to confirm requests to uninstall apps. Some reactions may use vibration. If you choose a gesture to lock the screen, Android may ask you to enable device administrator access. Locking the screen is the only administrator function requested. You can revoke this access in Android security settings.
 
-Si exportas una copia de seguridad, tú eliges el destino en el selector de Android. El archivo puede incluir accesos, nombres personalizados, aplicaciones ocultas, imágenes de iconos, historial y ajustes. La copia **no está cifrada**. Guárdala en un lugar privado. Si la compartes, quien la reciba podría leer su contenido.
+When you open another app, follow a link or use a third-party widget, that provider handles the content and interactions it receives under its own privacy policy. If you choose cloud storage for a backup, that service receives the file you choose to export.
 
-## Cómo controlar y eliminar los datos
+## Backups
 
-Puedes cambiar el idioma, desactivar los gatos, borrar búsquedas y restablecer ajustes. Antes de determinadas operaciones de restauración y restablecimiento, la aplicación guarda una copia local de recuperación. Los datos se conservan hasta que los sustituyes o eliminas. Para quitar los datos internos, puedes borrar el almacenamiento de Pretty Pet Launcher desde Android o desinstalarlo. Si activaste el bloqueo de pantalla, Android puede pedir que revoques primero la autorización de administrador.
+When you export a backup, you choose where to save it in the Android file picker. It may include custom names, references to apps and profiles, hidden apps, shortcuts, icon images, search history, settings and your progress, including your miau balance. The launcher does not encrypt this file. Keep it somewhere private. Anyone with access to it may be able to read it.
 
-Las copias que exportaste se conservan en el destino que elegiste. Puedes eliminarlas desde el gestor de archivos. Si tienes preguntas sobre el tratamiento de datos o necesitas ayuda para borrarlos, escribe a **[correo de contacto]**.
+Before certain restore or reset operations, the launcher saves a local recovery copy. This copy may contain information from before the change, even after you clear search history or edit your home screen.
+
+## Retention and deletion
+
+Launcher data stays on your device until it is changed, deleted or replaced. To remove all local launcher data, including the recovery copy, clear Pretty Pet Launcher's storage in Android app settings or uninstall it. If you enabled device administrator access, you may need to turn it off first. Delete any exported backups separately from the locations where you saved them. Removing the launcher leaves your other apps installed.
+
+## Contact
+
+For privacy questions, email Lu Developer at ludeveloper97@gmail.com. If you contact us, we receive your email address and the information you choose to send so that we can answer your request. Please avoid attaching home screen backups or unnecessary personal information. You can use the same address to request deletion of your message.
